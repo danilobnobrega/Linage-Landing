@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/dashboard/:path*", "destination": "https://linage-plataform.vercel.app/dashboard/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

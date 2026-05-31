@@ -441,20 +441,20 @@ gsap.from('.signature > *', {
 })
 
 // --- CTA Links ---
-const APP_URL = 'https://app.linage.app'
+const APP_URL = 'https://linage.app'
 
 document.querySelector('.nav-btn-entrar')?.addEventListener('click', () => {
-  window.location.href = `${APP_URL}/sign-in`
+  window.location.href = `${APP_URL}/dashboard/sign-in`
 })
 
 document.querySelectorAll('.nav-btn-comecar, .hero-cta .btn-primary').forEach(btn => {
   btn.addEventListener('click', () => {
-    window.location.href = `${APP_URL}/sign-up`
+    window.location.href = `${APP_URL}/dashboard/sign-up`
   })
 })
 
 document.querySelectorAll('.price-card .btn').forEach(btn => {
   btn.addEventListener('click', () => {
-    window.location.href = `${APP_URL}/sign-up`
+    window.location.href = `${APP_URL}/dashboard/sign-up`
   })
 })
